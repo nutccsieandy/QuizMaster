@@ -1,0 +1,9 @@
+chapter_id,question_no,question,option_a,option_b,option_c,option_d,answer
+1,1,Python 屬於哪一種程式語言？,高階語言,組合語言,機器語言,資料庫語言,A
+1,2,HTML 主要負責網頁的哪個部分？,資料庫備份,頁面結構,伺服器防火牆,網路封包分析,B
+2,1,在 Python 中儲存文字通常使用哪種型態？,int,float,str,bool,C
+2,2,布林值主要表示什麼？,整數大小,小數資料,真假狀態,文字段落,C
+3,1,Python 的條件判斷主要使用哪個關鍵字？,if,for,def,import,A
+4,1,重複執行程式通常使用哪種結構？,變數,迴圈,資料庫,圖片,B
+5,1,Python 定義函數使用哪個關鍵字？,class,return,def,while,C
+6,1,pandas 常用的表格資料結構是什麼？,DataFrame,Router,Firewall,Loop,A
